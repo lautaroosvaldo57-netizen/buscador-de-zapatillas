@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Buscador de Zapatillas</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>Buscador de Zapatillas Argentina</h1>
+    </header>
+
+    <main>
+        <div class="search-container">
+            <input type="text" id="shoeInput" placeholder="Ingresa modelo de zapatilla...">
+            <select id="brandSelect">
+                <option value="all">Todas</option>
+                <option value="stockcenter">StockCenter</option>
+                <option value="solodeportes">Solo Deportes</option>
+                <option value="dexter">Dexter</option>
+                <option value="opensports">Open Sports</option>
+                <option value="grid">Grid</option>
+                <option value="dash">Dash</option>
+            </select>
+            <button id="searchBtn">Buscar</button>
+        </div>
+
+        <div id="suggestions"></div>
+        <div id="results"></div>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
